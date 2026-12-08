@@ -18,6 +18,7 @@
 ![M3U](https://img.shields.io/badge/M3U-Desteklenir-334155?style=flat-square)
 
 [![APK İndir](https://img.shields.io/badge/APK_%C4%B0ND%C4%B0R-DOWNLOAD-16a34a?style=for-the-badge&logo=android&logoColor=white)](https://github.com/zerodayip/zeroiptv-apk/releases/latest)
+[![Official Website](https://img.shields.io/badge/WEB_SITE-RESM%C3%8E_S%C4%B0TE-FF8928?style=for-the-badge&logo=cloudflare&logoColor=white)](https://zeroiptv.zeroipday.workers.dev/)
 [![GitHub Star](https://img.shields.io/badge/GitHub-Star-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zerodayip/zeroiptv-apk)
 
 [Türkçe](#türkçe) · [English](#english) · [Ekran görüntüleri / Screenshots](#screenshots) · [Sürümler / Releases](https://github.com/zerodayip/zeroiptv-apk/releases)
@@ -30,7 +31,7 @@
 
 ZeroIPTV, canlı TV, film ve dizi deneyimini tek bir arayüzde birleştiren Android medya oynatıcısıdır. Telefon, tablet ve televizyon için tasarlanmıştır; Xtream IPTV, M3U ve desteklenen eklentilerle çalışır.
 
-[Uygulama ekran görüntülerini inceleyin](#screenshots).
+[Resmî web sitesi](https://zeroiptv.zeroipday.workers.dev/) · [Uygulama ekran görüntülerini inceleyin](#screenshots).
 
 ### Özellikler
 
@@ -78,7 +79,7 @@ ZeroIPTV'yi beğendiyseniz [GitHub'da ⭐ Star vererek](https://github.com/zerod
 
 ZeroIPTV is an Android media player that brings live TV, movies and series together in one interface. Designed for phones, tablets and TVs, it supports Xtream IPTV, M3U and compatible add-ons.
 
-[Explore the app screenshots](#screenshots).
+[Official website](https://zeroiptv.zeroipday.workers.dev/) · [Explore the app screenshots](#screenshots).
 
 ### Features
 
@@ -166,6 +167,6 @@ Bu depo APK dağıtımı için kullanılır; uygulamanın kaynak kodu burada yay
 
 This repository distributes APK releases; application source code is not published here. Use only content you are authorized to access.
 
-[Download](https://github.com/zerodayip/zeroiptv-apk/releases/latest) · [Releases](https://github.com/zerodayip/zeroiptv-apk/releases) · [Issues](https://github.com/zerodayip/zeroiptv-apk/issues)
+[Website](https://zeroiptv.zeroipday.workers.dev/) · [Download](https://github.com/zerodayip/zeroiptv-apk/releases/latest) · [Releases](https://github.com/zerodayip/zeroiptv-apk/releases) · [Issues](https://github.com/zerodayip/zeroiptv-apk/issues)
 
 </div>
