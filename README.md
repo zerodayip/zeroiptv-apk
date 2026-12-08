@@ -141,24 +141,18 @@ ZeroIPTV'nin gerçek Android telefon arayüzü / Actual ZeroIPTV Android phone i
   <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/mobile-07.png" alt="Son bölümler / Latest episodes" width="31%">
 </p>
 
-<details>
-<summary><b>İndirmeler / Downloads</b></summary>
+### İndirmeler / Downloads
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/downloads.png" alt="İndirilen bölümler / Downloaded episodes" width="31%">
 </p>
 
-</details>
-
-<details>
-<summary><b>Kullanıcı hesapları ve profiller / User accounts and profiles</b></summary>
+### Kullanıcı hesapları ve profiller / User accounts and profiles
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/add-user-01.png" alt="Kullanıcı hesapları / User accounts" width="31%">
   <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/add-user-02.png" alt="Yeni profil ekleme / Add profile" width="31%">
 </p>
-
-</details>
 
 <!-- Sonraki gerçek ekran görüntüleri hazır olduğunda eklenecek: logo.png, login.png, tv-01.png – tv-06.png, addons-01.png – addons-02.png, settings-01.png – settings-03.png, add-user-03.png, tv-player.png, mobile-player.png. -->
 
