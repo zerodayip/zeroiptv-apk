@@ -146,6 +146,22 @@ ZeroIPTV'nin gerçek uygulama ekranları / Actual ZeroIPTV app screenshots.
 </p>
 
 
+### Android TV
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-01.png" alt="TV dizi kataloğu / TV series catalog" width="48%">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-02.png" alt="TV sezon ve bölüm seçimi / TV seasons and episodes" width="48%">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-03.png" alt="TV film kataloğu / TV movie catalog" width="48%">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-04.png" alt="TV eklenti kataloğu / TV add-on catalog" width="48%">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-05.png" alt="TV genel arama / TV global search" width="48%">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-06.png" alt="TV uygulama ayarları / TV app settings" width="48%">
+</p>
+
 ### Video oynatıcı / Video player
 
 <p align="center">
@@ -170,6 +186,19 @@ ZeroIPTV'nin gerçek uygulama ekranları / Actual ZeroIPTV app screenshots.
 </p>
 
 
+### Giriş ekranları / Sign-in screens
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/login-1.png" alt="Yeni üyelik / New membership" width="48%">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/login-2.png" alt="İlk IPTV hesabını oluşturma / Initial IPTV account setup" width="48%">
+</p>
+
+### Kullanıcı seçimi / User selection
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/user-surface.png" alt="Kullanıcı ve profil seçimi / User and profile selection" width="80%">
+</p>
+
 ### Eklentiler / Add-ons
 
 <p align="center">
@@ -187,40 +216,7 @@ ZeroIPTV'nin gerçek uygulama ekranları / Actual ZeroIPTV app screenshots.
 </p>
 
 
-<!--
-Görseller GitHub images/ klasörüne yüklendikten sonra aşağıdaki bölümü açmak için bu HTML yorumunun başlangıç ve bitiş satırlarını kaldırın.
 
-### Giriş ekranları / Sign-in screens
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/login-1.png" alt="Giriş ekranı 1 / Sign-in screen 1" width="31%">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/login-2.png" alt="Giriş ekranı 2 / Sign-in screen 2" width="31%">
-</p>
-
-### Kullanıcı ekranı / User interface
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/user-surface.png" alt="Kullanıcı ekranı / User screen" width="31%">
-</p>
-
-### Android TV
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-01.png" alt="TV ekranı 1 / TV screen 1" width="48%">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-02.png" alt="TV ekranı 2 / TV screen 2" width="48%">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-03.png" alt="TV ekranı 3 / TV screen 3" width="48%">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-04.png" alt="TV ekranı 4 / TV screen 4" width="48%">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-05.png" alt="TV ekranı 5 / TV screen 5" width="48%">
-  <img src="https://raw.githubusercontent.com/zerodayip/zeroiptv-apk/main/images/tv-06.png" alt="TV ekranı 6 / TV screen 6" width="48%">
-</p>
-
--->
 
 ---
 
