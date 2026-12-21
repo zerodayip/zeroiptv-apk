@@ -5,7 +5,7 @@
 # ZeroIPTV
 
 **Tüm eğlence tek bir uygulamada.**  
-*Your entertainment, in one player.*
+**Your entertainment, in one player.**
 
 [![Son sürüm](https://img.shields.io/github/v/release/zerodayip/zeroiptv-apk?style=flat-square&label=S%C3%BCr%C3%BCm&color=16a34a)](https://github.com/zerodayip/zeroiptv-apk/releases/latest)
 [![İndirmeler](https://img.shields.io/github/downloads/zerodayip/zeroiptv-apk/total?style=flat-square&label=%C4%B0ndirme&color=2563eb)](https://github.com/zerodayip/zeroiptv-apk/releases)
